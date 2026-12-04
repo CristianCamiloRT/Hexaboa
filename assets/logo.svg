@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+  <defs>
+    <linearGradient id="hex" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#9bd65a"/>
+      <stop offset="1" stop-color="#3c873a"/>
+    </linearGradient>
+  </defs>
+  <!-- Hexágono: guiño a Node.js -->
+  <polygon points="128,14 226.7,71 226.7,185 128,242 29.3,185 29.3,71" fill="#151a21" stroke="url(#hex)" stroke-width="16" stroke-linejoin="round"/>
+  <!-- Dos serpientes entrelazadas en azul y amarillo: guiño a Python -->
+  <g fill="none" stroke-width="24" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M168 76H108a16 16 0 0 0-16 16v7a16 16 0 0 0 16 16h42" stroke="#4b8bbe"/>
+    <path d="M88 180h60a16 16 0 0 0 16-16v-7a16 16 0 0 0-16-16h-42" stroke="#ffd43b"/>
+  </g>
+  <circle cx="162" cy="72" r="4" fill="#151a21"/>
+  <circle cx="94" cy="184" r="4" fill="#151a21"/>
+</svg>

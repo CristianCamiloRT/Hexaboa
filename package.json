@@ -1,0 +1,18 @@
+{
+  "name": "hexaboa",
+  "productName": "Hexaboa",
+  "version": "1.0.0",
+  "description": "A graphical version manager for Node.js and Python on Windows",
+  "main": "src/main/main.js",
+  "license": "MIT",
+  "scripts": {
+    "start": "electron .",
+    "test:core": "node scripts/core-test.js",
+    "icon": "electron scripts/make-icon.js",
+    "dist": "electron-packager . Hexaboa --platform=win32 --arch=x64 --out=dist --overwrite --icon=assets/icon.ico --ignore=\"^/(dist|scripts|\\.claude)\""
+  },
+  "devDependencies": {
+    "@electron/packager": "latest",
+    "electron": "latest"
+  }
+}
