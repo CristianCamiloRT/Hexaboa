@@ -9,7 +9,7 @@
     "start": "electron .",
     "test:core": "node scripts/core-test.js",
     "icon": "electron scripts/make-icon.js",
-    "dist": "electron-packager . Hexaboa --platform=win32 --arch=x64 --out=dist --overwrite --icon=assets/icon.ico --ignore=\"^/(dist|scripts|\\.claude)\""
+    "dist": "electron-packager . Hexaboa --platform=win32 --arch=x64 --out=dist --overwrite --icon=assets/icon.ico --ignore=\"^/(dist|scripts|docs|\\.claude)\""
   },
   "devDependencies": {
     "@electron/packager": "latest",

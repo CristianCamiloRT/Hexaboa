@@ -8,6 +8,8 @@ Hexaboa does what `nvm-windows` and `pyenv-win` do — install several versions 
 
 > The interface is currently in Spanish.
 
+![Hexaboa home screen showing the global Node.js and Python versions](docs/screenshots/home.png)
+
 ## Contents
 
 - [Features](#features)
@@ -73,6 +75,10 @@ Terminals that were already open before step 2 keep their old `PATH`; close and 
 ### Finding a version
 
 The list shows *Recomendadas* by default: the newest release of every line that is still supported. Switch to *Todas* for the full history, type in the search box (for example `20` or `3.12`), or tick *Incluir pre-releases*.
+
+| Node.js | Python |
+| --- | --- |
+| ![Node.js page with installed and available versions](docs/screenshots/node.png) | ![Python page with installed and available versions](docs/screenshots/python.png) |
 
 ### Working on a project with a different version
 
